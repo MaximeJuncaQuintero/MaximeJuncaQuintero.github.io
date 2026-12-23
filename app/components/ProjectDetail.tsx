@@ -33,7 +33,7 @@ interface ProjectDetailProps {
   screenshotsLayout?: 'default' | 'large'
 }
 
-function SectionBlock({ label, children }: { label: string; children: React.ReactNode }) {
+export function SectionBlock({ label, children }: { label: string; children: React.ReactNode }) {
   return (
     <div className="rounded-2xl border overflow-hidden" style={{ background: 'var(--surface)', borderColor: 'var(--border)' }}>
       <div
@@ -50,7 +50,7 @@ function SectionBlock({ label, children }: { label: string; children: React.Reac
   )
 }
 
-function SideCard({ label, children }: { label: string; children: React.ReactNode }) {
+export function SideCard({ label, children }: { label: string; children: React.ReactNode }) {
   return (
     <div className="rounded-2xl border overflow-hidden" style={{ background: 'var(--surface)', borderColor: 'var(--border)' }}>
       <div

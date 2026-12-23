@@ -9,6 +9,7 @@ import { useLanguage } from '../context/LanguageContext'
 import { translations } from '../translations'
 import CRMThumbnail from './CRMThumbnail'
 import KnowLedgerThumbnail from './KnowLedgerThumbnail'
+import HubChessThumbnail from './HubChessThumbnail'
 
 type Category = 'all' | 'consulting' | 'pm' | 'research'
 
@@ -27,6 +28,16 @@ interface Project {
 }
 
 const projects: Project[] = [
+  {
+    title:       'Hub Chess',
+    description: 'A free AI chess coach I scoped and directed Claude coding agents to build. Its agent investigates my mistakes, and code rejects any move or number it cannot back up. Includes a replay of a real run.',
+    descriptionFr: "Un coach d'échecs IA gratuit, que j'ai cadré et fait construire par des agents Claude. Son agent enquête sur mes erreurs, et le code refuse tout coup ou nombre non vérifié. Une vraie enquête est à rejouer.",
+    image:       '',
+    link:        '/projects/hub-chess',
+    tech:        ['LLM agent', 'Evals', 'Stockfish', 'Cloudflare Workers'],
+    category:    'pm',
+    customThumbnail: <HubChessThumbnail />,
+  },
   {
     title:       'Amazon EU ATS KPI Library',
     description: 'A project focused on enhancing internal reporting tools and consolidating metrics visibility for Amazon Transportation Services. Utilized Excel macros and SQL queries.',
